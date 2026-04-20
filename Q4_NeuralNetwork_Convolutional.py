@@ -49,7 +49,7 @@ except ImportError:
 # =========================
 # Konfiguracija
 # =========================
-CSV_PATH = Path("/Users/4c/Desktop/GHQ/data/loto7hh_4600_k31.csv")
+CSV_PATH = Path("/data/loto7hh_4600_k31.csv")
 N_NUMBERS = 7
 N_MAX = 39
 
@@ -275,9 +275,8 @@ if __name__ == "__main__":
 Q4 NN (QCNN / Cong-Choi-Lukin): CSV: /data/loto7hh_4600_k31.csv
 redova: 4600 | seed: 39
 BEST hparam: nq= 8 | layers: 2 | cos(bias, freq_csv): 0.864516
-predikcija NEXT: (7, 11, 13, 15, 17, 27, 32)
+predikcija NEXT: (7, 11, x, y, z, 27, 32)
 """
-
 
 
 
